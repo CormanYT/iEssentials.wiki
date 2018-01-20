@@ -1,0 +1,1 @@
+Welcome to the iEssentials wiki! We will give you detailed explanations of how things work using our script.
