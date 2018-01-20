@@ -4,6 +4,7 @@
 
 /pex user <username> add <permission node> - That will give a player a permission node
 /pex group <username> add <permission node> - That will give a group or rank a permission node
+
 **If you are using GroupManager do this instead:**
 
 /manuadd <player> <permission> - That will give a player a permission node
