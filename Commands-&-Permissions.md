@@ -1,4 +1,4 @@
-# Why won't the permissions work?
+## Why won't the permissions work?
 If you are using PermissionsEx, this is what you do:
 /pex user <username> add <permission node> - That will give a player a permission node
 /pex group <username> add <permission node> - That will give a group or rank a permission node
