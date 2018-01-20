@@ -1,0 +1,2 @@
+# iEssentials
+You run a minecraft server and you have skript. You want to run a server only with scripts. Well, there is a requirement of a skript that has a good amount of administration commands. iEssentials is good for that as it has lots of great things to administrate your server with. 
