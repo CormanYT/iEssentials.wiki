@@ -1,1 +1,4 @@
-* Test
+Unfinished
+
+| Command | Aliases | Description | Permission |
+| --- | --- | --- | --- |
