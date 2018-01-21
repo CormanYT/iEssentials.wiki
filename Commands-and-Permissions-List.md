@@ -43,7 +43,10 @@ If you need help with the arguments it works like this:
 | /reply (message) | /r | Reply to the last player who sent you a message!
 | /helpop (message) | None | Send a message broadcast in chat so all players see what you need help with | iEssentials.helpop |
 | /afk | None | Go in a AFK (Away from Keyboard) mode in-game which can be cancelled by chatting or moving. | iEssentials.afk |
-| /warp
-| /setwarp
-| /delwarp
-| /warps
+| /warp (warp name) | None | Teleport to a warp | iEssentials.warp |
+| /setwarp (warp name) | None | Set a warp to your location | iEssentials.setwarp |
+| /delwarp (warp name) | None | Remove a warp that is already set | iEssentials.delwarp |
+| /warps | None | See a list of warps | iEssentials.warps |
+| /mail (action) [player] [message] | None | Send a player a message, check your mail and messages people sent you, clear your mail | iEssentials.mail.(action) |
+| /setspawn | None | Set a spawn players can teleport to | iEssentials.setspawn |
+| /spawn | None | Teleport to the spawn | iEssentials.spawn |
