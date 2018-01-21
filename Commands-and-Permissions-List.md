@@ -19,3 +19,9 @@ If you need help with the arguments it works like this:
 | /tp (player) | None | Teleport to a player | iEssentials.tp |
 | /tphere (player) | None | Teleport a player to you | iEssentials.tphere |
 | /tpall (player) | None | Teleport all players to you | iEssentials.tpall |
+| /god [player] | None | Toggle you or another player's invunerable state | iEssentials.god |
+| /heal [player] | None | Set the player's health to maximum | iEssentials.heal |
+| /sudo (player) (command) | None | Make another player do a command | iEssentials.sudo |
+| /clear | /ci | Clear your inventory. | iEssentials.clear |
+| /feed [player] | None | Set the player's hunger to maximum | iEssentials.feed |
+| /vanish [player] | /v | Toggle you or another player's invisible state | iEssentials.vanish |
