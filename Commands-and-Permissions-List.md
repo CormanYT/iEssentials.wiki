@@ -25,3 +25,25 @@ If you need help with the arguments it works like this:
 | /clear | /ci | Clear your inventory. | iEssentials.clear |
 | /feed [player] | None | Set the player's hunger to maximum | iEssentials.feed |
 | /vanish [player] | /v | Toggle you or another player's invisible state | iEssentials.vanish |
+| /ban (player) | None | Ban a player from your server! | iEssentials.ban |
+| /mute (player) | None | Mute a player on your server! | iEssentials.mute |
+| /freeze (player) | None | Make a player unable to move! | iEssentials.freeze |
+| /kick (player) | None | Kick a player from your server! | iEssentials.kick |
+| /unban (player) | /pardon | Unban a player from your server | iEssentials.unban |
+| /broadcast (message) | /bc | Broadcast a message for everyone on your server to hear! | iEssentials.broadcast |
+| /gamemode (type) [player] | /gm, /gms, /gmc, /gma, /gmsp | Change your, or another player's gamemode! | iEssentials.gamemode.(type) |
+| /skull (player) | None | Get a player's head! | iEssentials.skull |
+| /block-word (word) | None | Block a word from being usable in chat | iEssentials.block-word |
+| /unblock-word (word) | None | Unblock a word from being usable in chat | iEssentials.unblock-word |
+| /clearchat | None | Clear all messages from the chat | iEssentials.clearchat |
+| /mutechat | None | Mute the chat so no one can chat | iEssentials.mutechat |
+| /banip (player) | None | IP Ban a player to IP ban their IP address | iEssentials.banip |
+| /unbanip (ip address) | /pardonip | Unban a specific IP | iEssentials.unbanip |
+| /msg (username) (message) | /pm, /dm, /m | Send a player a private message! | iEssentials.msg |
+| /reply (message) | /r | Reply to the last player who sent you a message!
+| /helpop (message) | None | Send a message broadcast in chat so all players see what you need help with | iEssentials.helpop |
+| /afk | None | Go in a AFK (Away from Keyboard) mode in-game which can be cancelled by chatting or moving. | iEssentials.afk |
+| /warp
+| /setwarp
+| /delwarp
+| /warps
