@@ -4,7 +4,7 @@ Here is a list of commands, permissions, command descriptions and aliases!
 By the way if a command is "Various" instead of "/<command>" that means it's not a command, but just a permission.
 If you need help with the arguments it works like this:
 `[] = Optional
-<> = Required`
+() = Required`
 
 | Command | Aliases | Description | Permission |
 | --- | --- | --- | --- |
@@ -16,3 +16,4 @@ If you need help with the arguments it works like this:
 | /balance [player] | /bal | Checks your or a player's balance | iEssentials.balance |
 | /pay <player> <amount> | None | Pay's a player an amount from your balance | iEssentials.pay |
 | /getpos [player] | /coords, /pos | Get the coordinates of you, or another player. | iEssentials.getpos |
+| /tp (player)
