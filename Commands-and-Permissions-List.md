@@ -9,11 +9,13 @@ If you need help with the arguments it works like this:
 | Command | Aliases | Description | Permission |
 | --- | --- | --- | --- |
 | /iEssentials help [number] | None | Gives you a list of iEssentials Commands | iEssentials.help |
-| /eco set <player> <amount> | None | Sets a player's balance to an amount| iEssentials.eco.set |
-| /eco give <player> <amount> | None | Increases a player's balance by an amount | iEssentials.eco.give |
-| /eco take <player> <amount> | None | Decreases a player's balance by an amount | iEssentials.eco.take |
-| /eco reset <player> <amount> | None | Resets a player's balance | iEssentials.eco.take |
+| /eco set (player) (amount) | None | Sets a player's balance to an amount| iEssentials.eco.set |
+| /eco give (player) (amount) | None | Increases a player's balance by an amount | iEssentials.eco.give |
+| /eco take (player) (amount) | None | Decreases a player's balance by an amount | iEssentials.eco.take |
+| /eco reset (player) (amount) | None | Resets a player's balance | iEssentials.eco.take |
 | /balance [player] | /bal | Checks your or a player's balance | iEssentials.balance |
-| /pay <player> <amount> | None | Pay's a player an amount from your balance | iEssentials.pay |
+| /pay (player) (amount) | None | Pay's a player an amount from your balance | iEssentials.pay |
 | /getpos [player] | /coords, /pos | Get the coordinates of you, or another player. | iEssentials.getpos |
-| /tp (player)
+| /tp (player) | None | Teleport to a player | iEssentials.tp |
+| /tphere (player) | None | Teleport a player to you | iEssentials.tphere |
+| /tpall (player) | None | Teleport all players to you | iEssentials.tpall |
