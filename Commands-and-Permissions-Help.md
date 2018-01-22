@@ -3,8 +3,8 @@
 
 | Command | Description |
 | --- | --- |
-| /pex user <username> add <permission node> | Gives user a permission node |
-| /pex group <group/rank> add <permission node> | Gives group or rank a permission node |
+| /pex user <username> add <permission> | Gives user a permission node |
+| /pex group <group/rank> add <permission> | Gives group or rank a permission node |
 
 **If you are using GroupManager do this instead:**
 
