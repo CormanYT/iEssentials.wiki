@@ -48,5 +48,7 @@ If you need help with the arguments it works like this:
 | /delwarp (warp name) | None | Remove a warp that is already set | iEssentials.delwarp |
 | /warps | None | See a list of warps | iEssentials.warps |
 | /mail (action) [player] [message] | None | Send a player a message, check your mail and messages people sent you, clear your mail | iEssentials.mail.(action) |
+| /mailtoggle | None | Makes it so players cannot be sent mail | iEssentials.mailtoggle |
+| /commandspy | None | Spy on others' commands! | iEssentials.commandspy |
 | /setspawn | None | Set a spawn players can teleport to | iEssentials.setspawn |
 | /spawn | None | Teleport to the spawn | iEssentials.spawn |
