@@ -39,6 +39,7 @@ If you need help with the arguments it works like this:
 | /mutechat | None | Mute the chat so no one can chat | iEssentials.mutechat |
 | /banip (player) | None | IP Ban a player to IP ban their IP address | iEssentials.banip |
 | /unbanip (ip address) | /pardonip | Unban a specific IP | iEssentials.unbanip |
+| /commandspy | None | Spy on others' commands! | iEssentials.commandspy |
 | /msg (username) (message) | /pm, /dm, /m | Send a player a private message! | iEssentials.msg |
 | /reply (message) | /r | Reply to the last player who sent you a message!
 | /helpop (message) | None | Send a message broadcast in chat so all players see what you need help with | iEssentials.helpop |
@@ -49,6 +50,5 @@ If you need help with the arguments it works like this:
 | /warps | None | See a list of warps | iEssentials.warps |
 | /mail (action) [player] [message] | None | Send a player a message, check your mail and messages people sent you, clear your mail | iEssentials.mail.(action) |
 | /mailtoggle | None | Makes it so players cannot be sent mail | iEssentials.mailtoggle |
-| /commandspy | None | Spy on others' commands! | iEssentials.commandspy |
 | /setspawn | None | Set a spawn players can teleport to | iEssentials.setspawn |
 | /spawn | None | Teleport to the spawn | iEssentials.spawn |
