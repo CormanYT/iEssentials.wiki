@@ -31,6 +31,7 @@ If you need help with the arguments it works like this:
 | /kick (player) | None | Kick a player from your server! | iEssentials.kick |
 | /unban (player) | /pardon | Unban a player from your server | iEssentials.unban |
 | /broadcast (message) | /bc | Broadcast a message for everyone on your server to hear! | iEssentials.broadcast |
+| Extension of /broadcast | /bc | Use color codes in Broadcast | iEssentials.broadcast.color | 
 | /gamemode (type) [player] | /gm, /gms, /gmc, /gma, /gmsp | Change your, or another player's gamemode! | iEssentials.gamemode.(type) |
 | /skull (player) | None | Get a player's head! | iEssentials.skull |
 | /block-word (word) | None | Block a word from being usable in chat | iEssentials.block-word |
@@ -40,8 +41,13 @@ If you need help with the arguments it works like this:
 | /banip (player) | None | IP Ban a player to IP ban their IP address | iEssentials.banip |
 | /unbanip (ip address) | /pardonip | Unban a specific IP | iEssentials.unbanip |
 | /commandspy | None | Spy on others' commands! | iEssentials.commandspy |
+| /day | None | Change the time to day | iEssentials.day |
+| /night | None | Change the time to night | iEssentials.night |
+| /sun | None | Change the weather to sunny | iEssentials.sun |
+| /rain | None | Change the weather to rainy | iEssentials.rain |
+| /thunder | None | Change the weather to thunder-storm | iEssentials.thunder |
 | /msg (username) (message) | /pm, /dm, /m | Send a player a private message! | iEssentials.msg |
-| /reply (message) | /r | Reply to the last player who sent you a message!
+| Extension of /msg | /pm, /dm, /m | Use color codes when msging a player a message | iEssentials.msg.color |
 | /helpop (message) | None | Send a message broadcast in chat so all players see what you need help with | iEssentials.helpop |
 | /afk | None | Go in a AFK (Away from Keyboard) mode in-game which can be cancelled by chatting or moving. | iEssentials.afk |
 | /warp (warp name) | None | Teleport to a warp | iEssentials.warp |
@@ -49,6 +55,11 @@ If you need help with the arguments it works like this:
 | /delwarp (warp name) | None | Remove a warp that is already set | iEssentials.delwarp |
 | /warps | None | See a list of warps | iEssentials.warps |
 | /mail (action) [player] [message] | None | Send a player a message, check your mail and messages people sent you, clear your mail | iEssentials.mail.(action) |
+| Extension of /mail send | None | Use color codes when sending a player a message in mail | iEssentials.mail.color |
 | /mailtoggle | None | Makes it so players cannot be sent mail | iEssentials.mailtoggle |
+| /ignore <username> | None | Ignore or Unignore a Username | iEssentials.ignore |
+| /nick <nickname> | None | Change your nickname to Something Else | iEssentials.nick |
+| /list | None | Lists the amount of players online, and who they are. |
 | /setspawn | None | Set a spawn players can teleport to | iEssentials.setspawn |
 | /spawn | None | Teleport to the spawn | iEssentials.spawn |
+| Various | None | Allow the player to use Color Codes in Chat | iEssentials.chat.color |
