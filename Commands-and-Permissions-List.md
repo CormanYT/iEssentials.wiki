@@ -22,7 +22,7 @@ If you need help with the arguments it works like this:
 | /god [player] | None | Toggle you or another player's invunerable state | iEssentials.god |
 | /heal [player] | None | Set the player's health to maximum | iEssentials.heal |
 | /sudo (player) (command) | None | Make another player do a command | iEssentials.sudo |
-| /clear | /ci | Clear your inventory. | iEssentials.clear |
+| /clear [player] | /ci | Clear your inventory or another's. | iEssentials.clear, iEssentials.clear.others (clearing another player's inventory) |
 | /feed [player] | None | Set the player's hunger to maximum | iEssentials.feed |
 | /vanish [player] | /v | Toggle you or another player's invisible state | iEssentials.vanish |
 | /ban (player) | None | Ban a player from your server! | iEssentials.ban |
