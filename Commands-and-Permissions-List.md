@@ -30,12 +30,13 @@ If you need help with the arguments it works like this:
 | /freeze (player) | None | Make a player unable to move! | iEssentials.freeze |
 | /kick (player) | None | Kick a player from your server! | iEssentials.kick |
 | /unban (player) | /pardon | Unban a player from your server | iEssentials.unban |
-| /broadcast (message) | /bc | Broadcast a message for everyone on your server to hear! | iEssentials.broadcast |
-| Extension of /broadcast | /bc | Use color codes in Broadcast | iEssentials.broadcast.color | 
+| /broadcast (message) | /bc | Broadcast a message for everyone on your server to hear! | iEssentials.broadcast, iEssentials.broadcast.color (for color codes) |
 | /gamemode (type) [player] | /gm, /gms, /gmc, /gma, /gmsp | Change your, or another player's gamemode! | iEssentials.gamemode.(type) |
 | /skull (player) | None | Get a player's head! | iEssentials.skull |
-| /block-word (word) | None | Block a word from being usable in chat | iEssentials.block-word |
-| /unblock-word (word) | None | Unblock a word from being usable in chat | iEssentials.unblock-word |
+| /word | None | Base Command for /word block, /word unblock and /word blocked, Requires this permission to use those other commands | iEssentials.word |
+| /word block (word) | None | Block a word from being usable in chat | iEssentials.word.block, iEssentials.word |
+| /word blocked (word) | None | Check the list of block words | iEssentials.word.blocked, iEssentials.word |
+| /word unblock (word) | None | Unblock a word from being usable in chat | iEssentials.word.unblock, iEssentials.word |
 | /clearchat | None | Clear all messages from the chat | iEssentials.clearchat |
 | /mutechat | None | Mute the chat so no one can chat | iEssentials.mutechat |
 | /banip (player) | None | IP Ban a player to IP ban their IP address | iEssentials.banip |
@@ -46,11 +47,10 @@ If you need help with the arguments it works like this:
 | /sun | None | Change the weather to sunny | iEssentials.sun |
 | /rain | None | Change the weather to rainy | iEssentials.rain |
 | /thunder | None | Change the weather to thunder-storm | iEssentials.thunder |
-| /msg (username) (message) | /pm, /dm, /m | Send a player a private message! | iEssentials.msg |
-| Extension of /msg | /pm, /dm, /m | Use color codes when msging a player a message | iEssentials.msg.color |
+| /msg (username) (message) | /pm, /dm, /m | Send a player a private message! | iEssentials.msg, iEssentials.msg.color (for color codes) |
 | /helpop (message) | None | Send a message broadcast in chat so all players see what you need help with | iEssentials.helpop |
 | /afk | None | Go in a AFK (Away from Keyboard) mode in-game which can be cancelled by chatting or moving. | iEssentials.afk |
-| /warp (warp name) | None | Teleport to a warp | iEssentials.warp |
+| /warp (warp name) | None | Teleport to a warp | iEssentials.warp, iEssentials.warps.<warp name> (required for that specific warp), iEssentials.warp.others (warp others to a warp) |
 | /setwarp (warp name) | None | Set a warp to your location | iEssentials.setwarp |
 | /delwarp (warp name) | None | Remove a warp that is already set | iEssentials.delwarp |
 | /warps | None | See a list of warps | iEssentials.warps |
