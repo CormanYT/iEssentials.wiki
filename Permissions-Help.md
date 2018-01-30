@@ -27,3 +27,7 @@
 **What about one of the commands not on here?**
 
 You can check the permissions and commands list and it should have it there, then check what you need. Click [here](https://github.com/CormanYT/iEssentials/wiki/Commands-and-Permissions-List) to go to the permissions and commands list.
+
+## Does the permissions count for both aliases and the command itself?
+
+Yes, iEssentials.balance works for /balance and /bal (not /balance <player> or /bal <player>)
