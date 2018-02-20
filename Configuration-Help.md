@@ -13,8 +13,8 @@ ops-name-color: 4
 gamemode-on-join: false
 attack-join-delay: 10
 sudo-disabled: false
-commandspy-disabled: false
-`
+commandspy-disabled: false`
+
 This is in the file path "Your Server/plugins/iEssentials/config.yml".
 
 ## One of my configuration values won't work!
