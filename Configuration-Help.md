@@ -1,5 +1,6 @@
 In iEssentials Pre-Alpha 3.1.2 your configuration defaults to this:
 ![](https://cdn.discordapp.com/attachments/327840054238117888/415600139030233098/bandicam_2018-02-20_15-05-38-320.jpg)
+
 This file is in the file path "Your Server/plugins/iEssentials/config.yml".
 
 ## One of my configuration values won't work!
