@@ -1,21 +1,6 @@
 In iEssentials Pre-Alpha 3.1.2 your configuration defaults to this:
-`## |-------------|
-## | iEssentials |
-## |-------------|
-currency-prefix: $
-starting-balance: 0
-nickname-max-length: 45
-nickname-prefix: '~'
-god-on-disconnect: true
-spawn-on-death: true
-spawn-on-join: true
-ops-name-color: 4
-gamemode-on-join: false
-attack-join-delay: 10
-sudo-disabled: false
-commandspy-disabled: false`
-
-This is in the file path "Your Server/plugins/iEssentials/config.yml".
+![](https://cdn.discordapp.com/attachments/327840054238117888/415600139030233098/bandicam_2018-02-20_15-05-38-320.jpg)
+This file is in the file path "Your Server/plugins/iEssentials/config.yml".
 
 ## One of my configuration values won't work!
 
